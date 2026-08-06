@@ -2,15 +2,11 @@
 <h3 align="center">A Civil Engineer from Bangladesh.</h3>
 
 <p align="left"> <a href="https://twitter.com/imyourujjal" target="blank"><img src="https://img.shields.io/twitter/follow/imyourujjal?logo=twitter&style=for-the-badge" alt="imyourujjal" /></a> </p>
-
+## 📈 Contribution Activity
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=UjjalMallik&theme=react-dark&hide_border=true&bg_color=000000&color=00FF00&line=00FF00&point=FFFFFF" />
+</p>
 - 👨‍💻 All of my projects are available at [https://ujjalmallik.pro.bd](https://ujjalmallik.pro.bd)
-
-- 📝 I regularly write articles on [https://ujjalmallik.pro.bd/My%20Blog.html](https://ujjalmallik.pro.bd/My%20Blog.html)
-
-- 📫 How to reach me **ujjal.mallik@yahoo.com**
-
-- 📄 Know about my experiences [https://ujjalmallik.pro.bd/My%20Project.html](https://ujjalmallik.pro.bd/My%20Project.html)
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://twitter.com/imyourujjal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="imyourujjal" height="30" width="40" /></a>
