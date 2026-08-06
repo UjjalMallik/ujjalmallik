@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Profile Image -->
-  <img src="profile.png" alt="Ujjal Mallik" width="220" />
+  <img src="profile.jpg" alt="Ujjal Mallik" width="220" />
 <h1 align="center">Hi 👋, I'm Ujjal Mallik</h1>
 <h3 align="center">A Civil Engineer from Bangladesh.</h3>
 </p>
