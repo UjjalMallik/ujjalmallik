@@ -1,6 +1,6 @@
 <div align="center">
-  <!-- Animated Profile Image Reference -->
-  <img src="profile.svg" alt="Ujjal Mallik" width="220" />
+  <img src="profile.svg" alt="Profile Animated" />
+</div>
   
 <h1 align="center">Hi 👋, I'm Ujjal Mallik</h1>
 <h3 align="center">A Civil Engineer from Bangladesh.</h3>
