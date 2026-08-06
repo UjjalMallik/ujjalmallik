@@ -1,0 +1,32 @@
+<svg width="220" height="220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient for the animated border -->
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f2fe" />
+      <stop offset="50%" stop-color="#4facfe" />
+      <stop offset="100%" stop-color="#00f2fe" />
+    </linearGradient>
+    
+    <!-- Circular clip path for the image -->
+    <clipPath id="circleView">
+      <circle cx="110" cy="110" r="95" fill="#FFFFFF" />
+    </clipPath>
+  </defs>
+  
+  <!-- Outer Animated Border -->
+  <circle cx="110" cy="110" r="102" fill="none" stroke="url(#grad1)" stroke-width="5" stroke-dasharray="160 80">
+    <animateTransform 
+      attributeName="transform" 
+      type="rotate" 
+      from="0 110 110" 
+      to="360 110 110" 
+      dur="5s" 
+      repeatCount="indefinite" />
+  </circle>
+
+  <!-- Inner Subtle Border -->
+  <circle cx="110" cy="110" r="97" fill="none" stroke="#4facfe" stroke-width="2" opacity="0.5"/>
+  
+  <!-- Profile Image -->
+  <image width="220" height="220" href="https://i.ibb.co.com/gMnrkJTH/67111-jpg.png" clip-path="url(#circleView)" preserveAspectRatio="xMidYMid slice" />
+</svg>
