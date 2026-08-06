@@ -28,5 +28,5 @@
   <circle cx="110" cy="110" r="97" fill="none" stroke="#4facfe" stroke-width="2" opacity="0.5"/>
   
   <!-- Profile Image -->
-  <image width="220" height="220" href="https://i.ibb.co.com/gMnrkJTH/67111-jpg.png" clip-path="url(#circleView)" preserveAspectRatio="xMidYMid slice" />
+  <image width="220" height="220" href="profile.png" clip-path="url(#circleView)" preserveAspectRatio="xMidYMid slice" />
 </svg>
