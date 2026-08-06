@@ -4,7 +4,7 @@
 <h1 align="center">Hi 👋, I'm Ujjal Mallik</h1>
 <h3 align="center">A Civil Engineer from Bangladesh.</h3>
 </p>
-- 👨‍💻 All of my projects are available at [https://ujjalmallik.pro.bd](https://ujjalmallik.pro.bd)]
+👨‍💻 All of my projects are available at [https://ujjalmallik.pro.bd]
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://twitter.com/imyourujjal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="imyourujjal" height="30" width="40" /></a>
