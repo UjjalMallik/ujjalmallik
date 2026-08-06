@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Profile Image -->
-  <img src="https://i.ibb.co.com/gMnrkJTH/67111-jpg.png" alt="Ujjal Mallik" width="220" />
+  <img src="profile.png" alt="Ujjal Mallik" width="220" />
   <br/><br/>
 
 <h1 align="center">Hi 👋, I'm Ujjal Mallik</h1>
