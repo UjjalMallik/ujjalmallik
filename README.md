@@ -2,7 +2,7 @@
   <!-- Profile Image -->
   <img src="profile.jpg" alt="Ujjal Mallik" width="220" />
 <h1 align="center">Hi 👋, I'm Ujjal Mallik</h1>
-<h3 align="center">A Civil Engineer from Bangladesh.</h3>
+<h3 align="center">A Civil Engineer.</h3>
 </p>
 👨‍💻 All of my projects are available at [https://ujjalmallik.pro.bd]
 <h3 align="left">Connect with me:</h3>
