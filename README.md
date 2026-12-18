@@ -1,20 +1,38 @@
 <div align="center">
-  <!-- Profile Image -->
-  <img src="profile.jpg" alt="Ujjal Mallik" width="220" />
-<h1 align="center">Hi 👋, I'm Ujjal Mallik</h1>
-<h3 align="center">A Civil Engineer.</h3>
-</p>
-👨‍💻 All of my projects are available at [https://ujjalmallik.pro.bd]
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/imyourujjal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="imyourujjal" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/ujjalmallik" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ujjalmallik" height="30" width="40" /></a>
-<a href="https://fb.com/yourujjal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="yourujjal" height="30" width="40" /></a>
-<a href="https://instagram.com/um.ujjal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="itz.your.ujjal" height="30" width="40" /></a>
-<a href="https://www.youtube.com/@ujjalmallik" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="ujjalmallik" height="30" width="40" /></a>
-</p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> </p>
+<img src="profile.jpg" alt="Ujjal Mallik" width="180" />
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ujjalmallik&" alt="ujjalmallik" /></p>
+# Hi 👋, I'm Ujjal Mallik
+
+**Civil Engineer by profession, Android developer by passion.**
+Building for the physical world by day — and for the love of music by night. 🏗️🎧
+
+📍 Dhaka, Bangladesh · 🌐 [ujjalmallik.pro.bd](https://ujjalmallik.pro.bd)
+
+</div>
+
+## 🎵 Featured Project — UMtify
+
+[**UMtify**](https://github.com/UjjalMallik/UMtify) is an open-source, ad-free Android music player with lossless & Hi-Res (24-bit) streaming, a full local music library, offline downloads, and a Liquid Glass UI — built with Kotlin and Jetpack Compose.
+
+- 🌐 Website: [umtify.asf.run](https://umtify.asf.run/)
+- 📢 Telegram Channel: [t.me/umtify](https://t.me/umtify)
+- 💬 Discussion Group: [t.me/umtifydiscussion](https://t.me/umtifydiscussion)
+
+## 🛠️ Languages & Tools
+
+- **Android:** Kotlin · Jetpack Compose · Material 3 · Media3 / ExoPlayer
+- **Web:** HTML5 · CSS3 · Firebase
+- **Tools:** Git · GitHub Actions · Android Studio · Photoshop · Illustrator
+
+## 🤝 Connect with me
+
+[LinkedIn](https://linkedin.com/in/ujjalmallik) · [X (Twitter)](https://twitter.com/imyourujjal) · [Facebook](https://fb.com/yourujjal) · [Instagram](https://instagram.com/um.ujjal) · [YouTube](https://www.youtube.com/@ujjalmallik) · [Telegram](https://t.me/UjjalMallik)
+
+---
+
+<div align="center">
+
+*Welcome to my digital playground — glad you stopped by!* ✨
+
+</div>
