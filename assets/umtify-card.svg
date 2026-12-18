@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="UMtify — open-source, ad-free lossless Android music player">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0b1220"/><stop offset=".6" stop-color="#111a30"/><stop offset="1" stop-color="#1b1440"/>
+</linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#818cf8"/><stop offset="1" stop-color="#fbbf24"/>
+</linearGradient>
+<linearGradient id="icon" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0891b2"/><stop offset="1" stop-color="#6d28d9"/>
+</linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+<path d="M40 0H0V40" fill="none" stroke="#38bdf8" stroke-width="1" opacity=".06"/>
+</pattern>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+.bar{transform-box:fill-box;transform-origin:50% 100%;animation:eq 1.3s ease-in-out infinite alternate}
+@keyframes eq{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+.fade{animation:fadeUp .9s ease backwards}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.pulse{animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+
+.float{animation:float 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+</style>
+</defs>
+<rect width="1000" height="320" rx="26" fill="url(#bg)"/>
+<rect width="1000" height="320" rx="26" fill="url(#grid)"/>
+<rect x="1" y="1" width="998" height="318" rx="25" fill="none" stroke="url(#accent)" stroke-opacity=".6" stroke-width="2"/>
+<rect x="24" y="24" width="952" height="272" rx="20" fill="#ffffff" opacity=".035"/>
+<g class="float">
+<rect x="56" y="52" width="92" height="92" rx="24" fill="url(#icon)"/>
+<rect x="56" y="52" width="92" height="92" rx="24" fill="none" stroke="#ffffff" stroke-opacity=".35"/>
+<g fill="#ffffff"><path d="M96 66v44.5a13 10.5 0 1 1-7-9.6V74l34-8v40.5a13 10.5 0 1 1-7-9.6V58z"/></g>
+</g>
+<text x="176" y="102" font-size="19" letter-spacing="4" fill="#22d3ee" font-weight="700">FEATURED PROJECT</text>
+<text x="174" y="152" font-size="54" font-weight="800" fill="#f1f5f9">UM<tspan fill="url(#accent)">tify</tspan></text>
+<text x="64" y="196" font-size="20.5" fill="#cbd5e1">Open-source, ad-free lossless &amp; Hi-Res Android music player</text>
+<text x="64" y="0" font-size="1" fill="none"></text>
+<g><rect x="64" y="222" width="85" height="36" rx="18" fill="#ffffff" fill-opacity=".06" stroke="#22d3ee" stroke-opacity=".65"/><circle cx="83" cy="240" r="4" fill="#22d3ee" class="pulse"/><text x="114" y="246" text-anchor="middle" font-size="16.5" font-weight="600" fill="#e2e8f0">Kotlin</text></g><g><rect x="163.2" y="222" width="168" height="36" rx="18" fill="#ffffff" fill-opacity=".06" stroke="#818cf8" stroke-opacity=".65"/><circle cx="182.2" cy="240" r="4" fill="#818cf8" class="pulse"/><text x="254" y="246" text-anchor="middle" font-size="16.5" font-weight="600" fill="#e2e8f0">Jetpack Compose</text></g><g><rect x="345.2" y="222" width="150" height="36" rx="18" fill="#ffffff" fill-opacity=".06" stroke="#fbbf24" stroke-opacity=".65"/><circle cx="364.2" cy="240" r="4" fill="#fbbf24" class="pulse"/><text x="427" y="246" text-anchor="middle" font-size="16.5" font-weight="600" fill="#e2e8f0">Hi-Res 24-bit</text></g><g><rect x="508.79999999999995" y="222" width="168" height="36" rx="18" fill="#ffffff" fill-opacity=".06" stroke="#38bdf8" stroke-opacity=".65"/><circle cx="527.8" cy="240" r="4" fill="#38bdf8" class="pulse"/><text x="600" y="246" text-anchor="middle" font-size="16.5" font-weight="600" fill="#e2e8f0">Liquid Glass UI</text></g>
+<g opacity=".85"><rect class="bar" x="806" y="245" width="7" height="23" rx="3.5" fill="#22d3ee" opacity="0.9" style="animation-delay:0.00s;animation-duration:1.10s"/>
+<rect class="bar" x="820" y="212" width="7" height="56" rx="3.5" fill="#818cf8" opacity="0.9" style="animation-delay:0.12s;animation-duration:1.28s"/>
+<rect class="bar" x="834" y="197" width="7" height="71" rx="3.5" fill="#fbbf24" opacity="0.9" style="animation-delay:0.24s;animation-duration:1.46s"/>
+<rect class="bar" x="848" y="191" width="7" height="77" rx="3.5" fill="#22d3ee" opacity="0.9" style="animation-delay:0.36s;animation-duration:1.64s"/>
+<rect class="bar" x="862" y="204" width="7" height="64" rx="3.5" fill="#818cf8" opacity="0.9" style="animation-delay:0.48s;animation-duration:1.82s"/>
+<rect class="bar" x="876" y="219" width="7" height="49" rx="3.5" fill="#fbbf24" opacity="0.9" style="animation-delay:0.60s;animation-duration:1.10s"/>
+<rect class="bar" x="890" y="238" width="7" height="30" rx="3.5" fill="#22d3ee" opacity="0.9" style="animation-delay:0.72s;animation-duration:1.28s"/>
+<rect class="bar" x="904" y="217" width="7" height="51" rx="3.5" fill="#818cf8" opacity="0.9" style="animation-delay:0.84s;animation-duration:1.46s"/>
+<rect class="bar" x="918" y="201" width="7" height="67" rx="3.5" fill="#fbbf24" opacity="0.9" style="animation-delay:0.96s;animation-duration:1.64s"/>
+<rect class="bar" x="932" y="200" width="7" height="68" rx="3.5" fill="#22d3ee" opacity="0.9" style="animation-delay:1.08s;animation-duration:1.82s"/>
+<rect class="bar" x="946" y="211" width="7" height="57" rx="3.5" fill="#818cf8" opacity="0.9" style="animation-delay:1.20s;animation-duration:1.10s"/>
+<rect class="bar" x="960" y="234" width="7" height="34" rx="3.5" fill="#fbbf24" opacity="0.9" style="animation-delay:1.32s;animation-duration:1.28s"/></g>
+<text x="868" y="80" text-anchor="middle" font-size="17" fill="#94a3b8">FLAC · 24-bit</text>
+<text x="868" y="106" text-anchor="middle" font-size="15" fill="#64748b">bit-perfect audio</text>
+</svg>
