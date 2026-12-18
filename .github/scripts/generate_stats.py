@@ -1,13 +1,18 @@
 #!/usr/bin/env python3
-"""Regenerate assets/stats.svg from the GitHub API. No third-party services."""
+"""Regenerate assets/stats.svg + assets/stats-light.svg from the GitHub API.
+
+Self-hosted: no third-party stats services. Handles repo pagination so
+Total Stars / Total Forks stay accurate as the account grows.
+"""
+import datetime
 import json
-import math
 import os
-import random
 import urllib.request
 
 USER = "UjjalMallik"
-FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
+FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,Helvetica,Arial,sans-serif"
+DARK = dict(surface="#161b22", border="#30363d", text="#e6edf3", muted="#8b949e")
+LIGHT = dict(surface="#f6f8fa", border="#d0d7de", text="#1f2328", muted="#656d76")
 
 
 def api(path):
@@ -24,68 +29,51 @@ def api(path):
         return json.load(r)
 
 
-def bars(x0, y_base, n, w, gap, maxh, colors, seed=31):
-    rnd = random.Random(seed)
-    out = []
-    for i in range(n):
-        h = maxh * (0.25 + 0.75 * abs(math.sin(i * 0.55)) * rnd.uniform(0.55, 1.0))
-        x = x0 + i * (w + gap)
-        out.append(
-            f'<rect class="bar" x="{x:.0f}" y="{y_base-h:.0f}" width="{w}" height="{h:.0f}" '
-            f'rx="{w/2}" fill="{colors[i % len(colors)]}" opacity="0.9" '
-            f'style="animation-delay:{(i % 12) * 0.12:.2f}s;animation-duration:{1.1 + (i % 5) * 0.18:.2f}s"/>'
+def all_repos():
+    repos, page = [], 1
+    while True:
+        batch = api(f"/users/{USER}/repos?per_page=100&type=owner&page={page}")
+        repos.extend(batch)
+        if len(batch) < 100:
+            return repos
+        page += 1
+
+
+def stats_svg(p, stars, forks, followers, following, updated):
+    blocks = [(stars, "Total Stars"), (forks, "Total Forks"),
+              (followers, "Followers"), (following, "Following")]
+    parts = []
+    for i, (val, label) in enumerate(blocks):
+        x = 48 + i * 208
+        parts.append(
+            f'<text x="{x}" y="140" font-size="40" font-weight="700" fill="{p["text"]}">{val}</text>'
+            f'<text x="{x}" y="170" font-size="16" fill="{p["muted"]}">{label}</text>'
         )
-    return "\n".join(out)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="GitHub stats for {USER}">
+<defs><style>text{{font-family:{FONT}}}</style></defs>
+<rect width="900" height="240" rx="12" fill="{p['surface']}" stroke="{p['border']}"/>
+<text x="48" y="56" font-size="24" font-weight="700" fill="{p['text']}">GitHub at a Glance</text>
+<text x="852" y="56" text-anchor="end" font-size="14.5" fill="{p['muted']}">Updated {updated} UTC</text>
+<line x1="48" y1="80" x2="852" y2="80" stroke="{p['border']}"/>
+{''.join(parts)}
+<text x="48" y="212" font-size="14.5" fill="{p['muted']}">Auto-updated daily by GitHub Actions</text>
+</svg>
+"""
 
 
 def main():
     user = api(f"/users/{USER}")
-    repos = api(f"/users/{USER}/repos?per_page=100&type=owner")
+    repos = all_repos()
     stars = sum(r["stargazers_count"] for r in repos)
     forks = sum(r["forks_count"] for r in repos)
-    blocks = [
-        (stars, "Total Stars", "#fbbf24"),
-        (forks, "Total Forks", "#22d3ee"),
-        (user["followers"], "Followers", "#818cf8"),
-        (user["following"], "Following", "#38bdf8"),
-    ]
-    parts = []
-    for i, (val, label, color) in enumerate(blocks):
-        x = 70 + i * 228
-        parts.append(
-            f'<text x="{x+84}" y="128" text-anchor="middle" font-size="52" font-weight="800" fill="{color}">{val}</text>'
-            f'<text x="{x+84}" y="164" text-anchor="middle" font-size="17.5" fill="#94a3b8">{label}</text>'
-            f'<rect x="{x+34}" y="182" width="100" height="4" rx="2" fill="{color}" opacity=".65"/>'
-        )
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="GitHub stats for {USER}">
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#141d36"/>
-</linearGradient>
-<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#818cf8"/><stop offset="1" stop-color="#fbbf24"/>
-</linearGradient>
-<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-<path d="M40 0H0V40" fill="none" stroke="#38bdf8" stroke-width="1" opacity=".06"/>
-</pattern>
-<style>text{{font-family:{FONT}}}
-.bar{{transform-box:fill-box;transform-origin:50% 100%;animation:eq 1.3s ease-in-out infinite alternate}}
-@keyframes eq{{from{{transform:scaleY(.35)}}to{{transform:scaleY(1)}}}}
-</style>
-</defs>
-<rect width="1000" height="260" rx="26" fill="url(#bg)"/>
-<rect width="1000" height="260" rx="26" fill="url(#grid)"/>
-<rect x="1" y="1" width="998" height="258" rx="25" fill="none" stroke="url(#accent)" stroke-opacity=".55" stroke-width="2"/>
-<text x="56" y="58" font-size="24" font-weight="800" fill="#f1f5f9">GitHub <tspan fill="url(#accent)">at a Glance</tspan></text>
-<text x="944" y="58" text-anchor="end" font-size="15" fill="#64748b">auto-updated daily by GitHub Actions</text>
-{''.join(parts)}
-<g opacity=".7">{bars(56, 238, 58, 6, 9.6, 26, ["#22d3ee", "#818cf8", "#fbbf24"])}</g>
-</svg>
-"""
-    out = os.path.join(os.path.dirname(__file__), "..", "..", "assets", "stats.svg")
-    with open(os.path.normpath(out), "w") as f:
-        f.write(svg)
-    print(f"stats: stars={stars} forks={forks} followers={user['followers']} following={user['following']}")
+    updated = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+    assets = os.path.normpath(os.path.join(os.path.dirname(__file__), "..", "..", "assets"))
+    for name, palette in [("stats.svg", DARK), ("stats-light.svg", LIGHT)]:
+        svg = stats_svg(palette, stars, forks, user["followers"], user["following"], updated)
+        with open(os.path.join(assets, name), "w") as f:
+            f.write(svg)
+    print(f"stats: stars={stars} forks={forks} followers={user['followers']} "
+          f"following={user['following']} public_repos={user['public_repos']} updated={updated}")
 
 
 if __name__ == "__main__":
