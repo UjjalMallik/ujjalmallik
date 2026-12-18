@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="24" viewBox="0 0 900 24" role="img" aria-label="">
-<line x1="40" y1="12" x2="428" y2="12" stroke="#8b949e" stroke-opacity=".45"/>
-<circle cx="450" cy="12" r="2.5" fill="#8b949e" fill-opacity=".7"/>
-<line x1="472" y1="12" x2="860" y2="12" stroke="#8b949e" stroke-opacity=".45"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28" role="img" aria-label="">
+<defs><style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.14em}</style></defs>
+<line x1="40" y1="14" x2="404" y2="14" stroke="#8E8E93" stroke-opacity=".5" stroke-dasharray="2 6"/>
+<text x="450" y="19" text-anchor="middle" font-size="14" fill="#8E8E93">[ — ]</text>
+<line x1="496" y1="14" x2="860" y2="14" stroke="#8E8E93" stroke-opacity=".5" stroke-dasharray="2 6"/>
 </svg>

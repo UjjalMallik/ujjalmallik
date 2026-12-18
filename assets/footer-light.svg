@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="72" viewBox="0 0 900 72" role="img" aria-label="Ujjal Mallik, Dhaka, Bangladesh, ujjalmallik.pro.bd">
+<defs>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+<circle cx="1" cy="1" r="0.8" fill="#E0E0DC"/>
+</pattern>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.14em}
+.pulse{animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.25}50%{opacity:1}}
+.breathe{animation:breathe 3.8s ease-in-out infinite}
+@keyframes breathe{0%,100%{opacity:.35}50%{opacity:.9}}
+.led{animation:led 1.6s ease-in-out infinite alternate}
+@keyframes led{from{opacity:.18}to{opacity:1}}
+</style>
+</defs>
+<rect width="900" height="72" rx="20" fill="#F7F7F4" stroke="#D2D2CC"/>
+<rect width="900" height="72" rx="20" fill="url(#dots)"/>
+<g stroke="#66666B" stroke-width="1.4" opacity=".65"><path d="M18 26v-8h8M874 18h8v8M882 46v8h-8M26 54h-8v-8" fill="none"/></g>
+
+<g stroke="#66666B" stroke-width="2" class="breathe">
+<path d="M44 26v20M60 26v20M76 26v20"/>
+<path d="M824 26v20M840 26v20M856 26v20"/>
+</g>
+<text x="450" y="44" text-anchor="middle" font-size="15.5" fill="#66666B">UJJAL MALLIK // DHAKA, BD // UJJALMALLIK.PRO.BD</text>
+
+</svg>

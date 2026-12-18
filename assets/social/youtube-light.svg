@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290" height="132" viewBox="0 0 290 132" role="img" aria-label="YOUTUBE">
+<defs>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+<circle cx="1" cy="1" r="0.8" fill="#E0E0DC"/>
+</pattern>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.14em}
+.pulse{animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.25}50%{opacity:1}}
+.breathe{animation:breathe 3.8s ease-in-out infinite}
+@keyframes breathe{0%,100%{opacity:.35}50%{opacity:.9}}
+.led{animation:led 1.6s ease-in-out infinite alternate}
+@keyframes led{from{opacity:.18}to{opacity:1}}
+</style>
+</defs>
+<rect width="290" height="132" rx="20" fill="#F7F7F4" stroke="#D2D2CC"/>
+<rect width="290" height="132" rx="20" fill="url(#dots)"/>
+
+
+<circle cx="262" cy="26" r="4" fill="#D71921"/>
+<g transform="translate(30,26)"><rect x="0" y="4" width="30" height="22" rx="6" fill="#0B0B0C"/><path d="M12 10v10l9-5z" fill="#F7F7F4"/></g>
+<text x="30" y="112" font-size="16" font-weight="600" fill="#0B0B0C">YOUTUBE</text>
+
+</svg>

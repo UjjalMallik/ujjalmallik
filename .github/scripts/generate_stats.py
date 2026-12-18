@@ -1,18 +1,23 @@
 #!/usr/bin/env python3
-"""Regenerate assets/stats.svg + assets/stats-light.svg from the GitHub API.
+"""Regenerate Nothing-style stats widgets (assets/stats.svg + stats-light.svg).
 
-Self-hosted: no third-party stats services. Handles repo pagination so
-Total Stars / Total Forks stay accurate as the account grows.
+Self-hosted: numbers come from the GitHub API (full pagination) and are
+rendered in the same 5x7 dot-matrix vector font as the rest of the profile.
 """
 import datetime
 import json
 import os
+import sys
 import urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from dotmatrix import render as dm  # noqa: E402
+
 USER = "UjjalMallik"
-FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,Helvetica,Arial,sans-serif"
-DARK = dict(surface="#161b22", border="#30363d", text="#e6edf3", muted="#8b949e")
-LIGHT = dict(surface="#f6f8fa", border="#d0d7de", text="#1f2328", muted="#656d76")
+MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
+RED = "#D71921"
+DARK = dict(surface="#0A0A0B", grid="#1C1C1F", border="#2A2A2E", ink="#F4F4F0", muted="#8E8E93")
+LIGHT = dict(surface="#F7F7F4", grid="#E0E0DC", border="#D2D2CC", ink="#0B0B0C", muted="#66666B")
 
 
 def api(path):
@@ -40,23 +45,33 @@ def all_repos():
 
 
 def stats_svg(p, stars, forks, followers, following, updated):
-    blocks = [(stars, "Total Stars"), (forks, "Total Forks"),
-              (followers, "Followers"), (following, "Following")]
+    blocks = [(stars, "STARS"), (forks, "FORKS"),
+              (followers, "FOLLOWERS"), (following, "FOLLOWING")]
     parts = []
     for i, (val, label) in enumerate(blocks):
-        x = 48 + i * 208
-        parts.append(
-            f'<text x="{x}" y="140" font-size="40" font-weight="700" fill="{p["text"]}">{val}</text>'
-            f'<text x="{x}" y="170" font-size="16" fill="{p["muted"]}">{label}</text>'
-        )
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="GitHub stats for {USER}">
-<defs><style>text{{font-family:{FONT}}}</style></defs>
-<rect width="900" height="240" rx="12" fill="{p['surface']}" stroke="{p['border']}"/>
-<text x="48" y="56" font-size="24" font-weight="700" fill="{p['text']}">GitHub at a Glance</text>
-<text x="852" y="56" text-anchor="end" font-size="14.5" fill="{p['muted']}">Updated {updated} UTC</text>
-<line x1="48" y1="80" x2="852" y2="80" stroke="{p['border']}"/>
+        x = 44 + i * 208
+        if i:
+            parts.append(f'<line x1="{x-24}" y1="104" x2="{x-24}" y2="208" stroke="{p["border"]}"/>')
+        parts.append(dm(str(val), x, 112, pitch=9.5, fill=p["ink"]))
+        parts.append(f'<text x="{x+2}" y="212" font-size="14.5" fill="{p["muted"]}">{label}</text>')
+    label = (f'<circle cx="49" cy="47" r="5" fill="{RED}"/>'
+             + dm("03 / ACTIVITY", 68, 30, pitch=4.6, fill=p["ink"]))
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="900" height="248" viewBox="0 0 900 248" role="img" aria-label="GitHub stats for {USER}">
+<defs>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+<circle cx="1" cy="1" r="0.8" fill="{p['grid']}"/>
+</pattern>
+<style>text{{font-family:{MONO};letter-spacing:.14em}}
+.pulse{{animation:pulse 2.2s ease-in-out infinite}}
+@keyframes pulse{{0%,100%{{opacity:.25}}50%{{opacity:1}}}}
+</style>
+</defs>
+<rect width="900" height="248" rx="20" fill="{p['surface']}" stroke="{p['border']}"/>
+<rect width="900" height="248" rx="20" fill="url(#dots)"/>
+{label}
+<circle cx="512" cy="47" r="5.5" fill="{RED}" class="pulse"/>
+<text x="856" y="53" text-anchor="end" font-size="14" fill="{p['muted']}">SYNCED · UPDATED {updated} UTC</text>
 {''.join(parts)}
-<text x="48" y="212" font-size="14.5" fill="{p['muted']}">Auto-updated daily by GitHub Actions</text>
 </svg>
 """
 

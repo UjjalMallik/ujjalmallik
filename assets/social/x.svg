@@ -1,6 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="73" height="44" viewBox="0 0 73 44" role="img" aria-label="X">
-<defs><style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,Helvetica,Arial,sans-serif}</style></defs>
-<rect x="0.75" y="0.75" width="72" height="42.5" rx="21" fill="none" stroke="#6e7781" stroke-opacity=".55" stroke-width="1.5"/>
-<path d="M21 16l12 12M33 16L21 28" stroke="#6e7781" stroke-width="2.6" stroke-linecap="round"/>
-<text x="46" y="28" font-size="16.5" font-weight="600" fill="#6e7781">X</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290" height="132" viewBox="0 0 290 132" role="img" aria-label="X">
+<defs>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+<circle cx="1" cy="1" r="0.8" fill="#1C1C1F"/>
+</pattern>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.14em}
+.pulse{animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.25}50%{opacity:1}}
+.breathe{animation:breathe 3.8s ease-in-out infinite}
+@keyframes breathe{0%,100%{opacity:.35}50%{opacity:.9}}
+.led{animation:led 1.6s ease-in-out infinite alternate}
+@keyframes led{from{opacity:.18}to{opacity:1}}
+</style>
+</defs>
+<rect width="290" height="132" rx="20" fill="#0A0A0B" stroke="#2A2A2E"/>
+<rect width="290" height="132" rx="20" fill="url(#dots)"/>
+
+
+<circle cx="262" cy="26" r="4" fill="#D71921"/>
+<g transform="translate(30,26)"><path d="M3 3l22 22M25 3L3 25" stroke="#F4F4F0" stroke-width="3.4" stroke-linecap="round"/></g>
+<text x="30" y="112" font-size="16" font-weight="600" fill="#F4F4F0">X</text>
+
 </svg>
