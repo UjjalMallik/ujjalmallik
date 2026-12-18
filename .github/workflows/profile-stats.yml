@@ -2,7 +2,7 @@ name: Update profile stats & contribution snake
 
 on:
   schedule:
-    - cron: "17 18 * * *" # daily ~00:17 Asia/Dhaka
+    - cron: "0 0 * * *" # daily at 00:00 UTC
   workflow_dispatch:
 
 permissions:
@@ -18,20 +18,20 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Regenerate stats card (self-hosted, no third-party service)
+      - name: Regenerate stats cards (self-hosted, no third-party service)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 .github/scripts/generate_stats.py
 
-      - name: Commit stats card if changed
+      - name: Commit stats cards only if changed
         run: |
-          if git diff --quiet -- assets/stats.svg; then
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats.svg assets/stats-light.svg
+          if git diff --staged --quiet; then
             echo "Stats unchanged."
             exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats.svg
           git commit -m "chore: update profile stats card [skip ci]"
           git push
 
