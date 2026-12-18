@@ -18,12 +18,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Regenerate stats cards (self-hosted, no third-party service)
+      - name: Regenerate dot-matrix stats widgets (self-hosted)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 .github/scripts/generate_stats.py
 
-      - name: Commit stats cards only if changed
+      - name: Commit stats widgets only if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -38,13 +38,13 @@ jobs:
   snake:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate contribution snake SVGs
+      - name: Generate Nothing-palette contribution snake SVGs
         uses: platane/snk@v3
         with:
           github_user_name: UjjalMallik
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=%23D71921&color_dots=%23E8E8E2,%23C9C9C2,%238E8E93,%233A3A3E,%230B0B0C
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23D71921&color_dots=%23141416,%232E2E33,%23686870,%23B4B4BC,%23F4F4F0
 
       - name: Push snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
