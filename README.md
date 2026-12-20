@@ -29,7 +29,7 @@ Civil Engineer from Dhaka, Bangladesh. Not a traditional dev — I turn small id
   <img src="assets/umtify-card.svg" alt="UMtify — open-source, ad-free Android music player" width="100%" />
 </picture></a>
 
-[**UMtify**](https://github.com/UjjalMallik/UMtify) is an open-source, ad-free Android music player with lossless & Hi-Res (24-bit) streaming, a full local music library, and offline downloads. Forked from [kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord), customized and maintained with AI-assisted coding.
+[**UMtify**](https://github.com/UjjalMallik/UMtify) is an open-source, ad-free Android music player with lossless & Hi-Res (24-bit) streaming, a full local music library, and offline downloads.
 
 <a href="https://umtify.asf.run/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/website.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/social/website-light.svg" /><img src="assets/social/website.svg" alt="UMtify Website" width="32%" /></picture></a>
 <a href="https://t.me/umtify"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/channel.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/social/channel-light.svg" /><img src="assets/social/channel.svg" alt="UMtify Telegram Channel" width="32%" /></picture></a>
